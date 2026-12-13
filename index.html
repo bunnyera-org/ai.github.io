@@ -3,102 +3,39 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>BunnyEra LLC | AI-Assisted Ecommerce Operations</title>
-  <meta name="description" content="BunnyEra LLC provides AI-assisted ecommerce operations, product research, content creation, website support, and workflow automation for cross-border sellers and online brands." />
-  <style>
-    :root {
-      --bg: #071018;
-      --panel: #0d1824;
-      --panel-2: #101f2e;
-      --text: #f5f7fb;
-      --muted: #a7b3c3;
-      --soft: #748297;
-      --brand: #48d7ff;
-      --brand-2: #8d7cff;
-      --line: rgba(255,255,255,.10);
-      --ok: #55e6a5;
-    }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
-      background: radial-gradient(circle at 80% 0%, rgba(72,215,255,.22), transparent 34%), radial-gradient(circle at 10% 20%, rgba(141,124,255,.18), transparent 32%), var(--bg);
-      color: var(--text);
-      line-height: 1.65;
-    }
-    a { color: inherit; text-decoration: none; }
-    .wrap { width: min(1120px, 92%); margin: 0 auto; }
-    header {
-      position: sticky; top: 0; z-index: 10;
-      backdrop-filter: blur(18px);
-      background: rgba(7,16,24,.82);
-      border-bottom: 1px solid var(--line);
-    }
-    .nav { height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
-    .logo { font-weight: 900; letter-spacing: .2px; font-size: 22px; }
-    .logo span { color: var(--brand); }
-    nav { display: flex; align-items: center; gap: 22px; font-size: 14px; color: var(--muted); }
-    nav a:hover { color: var(--text); }
-    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 12px 18px; border-radius: 12px; border: 1px solid var(--line); background: rgba(255,255,255,.05); font-weight: 750; }
-    .btn.primary { background: linear-gradient(135deg, var(--brand), var(--brand-2)); color: #06101a; border: 0; box-shadow: 0 18px 60px rgba(72,215,255,.20); }
-    .hero { padding: 98px 0 72px; }
-    .hero-grid { display: grid; grid-template-columns: 1.1fr .9fr; gap: 44px; align-items: center; }
-    .eyebrow { color: var(--brand); font-weight: 800; letter-spacing: .14em; text-transform: uppercase; font-size: 12px; margin-bottom: 16px; }
-    h1 { font-size: clamp(42px, 7vw, 76px); line-height: 1.02; letter-spacing: -2.2px; margin-bottom: 22px; }
-    .lead { color: var(--muted); font-size: 19px; max-width: 720px; margin-bottom: 28px; }
-    .actions { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 28px; }
-    .trust-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 34px; }
-    .trust-card, .card, .service, .policy-card { background: rgba(255,255,255,.045); border: 1px solid var(--line); border-radius: 22px; }
-    .trust-card { padding: 16px; }
-    .trust-card strong { display: block; color: var(--text); font-size: 15px; }
-    .trust-card span { color: var(--soft); font-size: 13px; }
-    .hero-panel { padding: 26px; background: linear-gradient(180deg, rgba(255,255,255,.08), rgba(255,255,255,.035)); border: 1px solid var(--line); border-radius: 28px; box-shadow: 0 22px 80px rgba(0,0,0,.30); }
-    .panel-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; color: var(--muted); font-size: 13px; }
-    .status { color: var(--ok); font-weight: 800; }
-    .workflow { display: grid; gap: 12px; }
-    .step { padding: 16px; border-radius: 16px; background: rgba(7,16,24,.72); border: 1px solid rgba(255,255,255,.08); display: flex; justify-content: space-between; gap: 12px; }
-    .step b { display: block; }
-    .step span { color: var(--soft); font-size: 13px; }
-    section { padding: 78px 0; border-top: 1px solid rgba(255,255,255,.06); }
-    .section-head { max-width: 760px; margin-bottom: 34px; }
-    h2 { font-size: clamp(32px, 5vw, 48px); line-height: 1.12; letter-spacing: -1.2px; margin-bottom: 12px; }
-    .section-head p { color: var(--muted); font-size: 17px; }
-    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
-    .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
-    .service, .card, .policy-card { padding: 24px; }
-    .service .icon { font-size: 28px; margin-bottom: 14px; }
-    h3 { font-size: 21px; margin-bottom: 9px; }
-    .service p, .card p, .policy-card p, li { color: var(--muted); }
-    ul { padding-left: 20px; margin-top: 12px; }
-    .company-box { background: linear-gradient(135deg, rgba(72,215,255,.13), rgba(141,124,255,.12)); border: 1px solid rgba(72,215,255,.25); border-radius: 28px; padding: 30px; }
-    .info-list { display: grid; gap: 14px; margin-top: 18px; }
-    .info-row { display: grid; grid-template-columns: 190px 1fr; gap: 14px; padding-top: 14px; border-top: 1px solid rgba(255,255,255,.10); }
-    .info-row span { color: var(--soft); }
-    .info-row b { font-weight: 750; }
-    .contact-card { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; align-items: stretch; }
-    footer { border-top: 1px solid var(--line); padding: 34px 0; color: var(--soft); }
-    .footer-grid { display: flex; justify-content: space-between; gap: 24px; flex-wrap: wrap; }
-    .legal-links { display: flex; gap: 16px; flex-wrap: wrap; }
-    @media (max-width: 860px) {
-      nav { display: none; }
-      .hero-grid, .grid-3, .grid-2, .contact-card { grid-template-columns: 1fr; }
-      .trust-row { grid-template-columns: 1fr; }
-      .info-row { grid-template-columns: 1fr; }
-      .hero { padding-top: 72px; }
-    }
-  </style>
+  <title data-i18n="page.title">BunnyEra LLC | Ecommerce Operations &amp; Digital Services</title>
+  <meta name="description" content="BunnyEra LLC is a US-registered company providing ecommerce operations support, product research, listing and marketing content, storefront page support and workflow documentation for online sellers and cross-border brands." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://bunnyera.com/" />
+  <link rel="icon" href="/assets/favicon.png" />
+  <link rel="stylesheet" href="/assets/site.css" />
 </head>
-<body>
+<body data-page="home">
+
   <header>
     <div class="wrap nav">
-      <a class="logo" href="/">Bunny<span>Era</span></a>
-      <nav>
-        <a href="#services">Services</a>
-        <a href="#about">About</a>
-        <a href="#process">Process</a>
-        <a href="#company">Company</a>
-        <a href="#contact">Contact</a>
+      <a class="logo" href="/"><img src="/assets/logo-header.png" alt="BunnyEra" />Bunny<em>Era</em></a>
+      <nav class="links">
+        <a href="#services" data-i18n="nav.services">Services</a>
+        <a href="#process" data-i18n="nav.process">Process</a>
+        <a href="#company" data-i18n="nav.company">Company</a>
+        <a href="#faq" data-i18n="nav.faq">FAQ</a>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
       </nav>
-      <a class="btn" href="mailto:support@bunnyerapro.com">Contact</a>
+      <div class="nav-right">
+        <label class="lang" title="Language">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 3 2.6 15 0 18M12 3c-2.6 3-2.6 15 0 18"/></svg>
+          <select id="langSelect" aria-label="Language">
+            <option value="en">English</option>
+            <option value="zh-CN">简体中文</option>
+            <option value="zh-TW">繁體中文</option>
+            <option value="ja">日本語</option>
+            <option value="es">Español</option>
+            <option value="de">Deutsch</option>
+          </select>
+        </label>
+        <a class="btn primary" href="#contact" data-i18n="nav.cta">Contact us</a>
+      </div>
     </div>
   </header>
 
@@ -106,26 +43,39 @@
     <section class="hero">
       <div class="wrap hero-grid">
         <div>
-          <div class="eyebrow">BunnyEra LLC · Ecommerce Operations · AI Workflow Support</div>
-          <h1>AI-assisted operations for cross-border ecommerce brands.</h1>
-          <p class="lead">BunnyEra LLC helps online sellers and small businesses improve product research, listing quality, marketing content, website operations, and internal workflow automation.</p>
+          <div class="eyebrow" data-i18n="hero.eyebrow">BunnyEra LLC · Wyoming, United States · Digital services</div>
+          <h1 data-i18n="hero.h1">Ecommerce operations support for online brands and cross-border sellers.</h1>
+          <p class="lead" data-i18n="hero.lead">BunnyEra LLC is a US-registered company providing product research, listing and content production, storefront page support and workflow documentation for online sellers. Work is delivered digitally under a defined scope and quote.</p>
           <div class="actions">
-            <a class="btn primary" href="#services">View Services</a>
-            <a class="btn" href="#contact">Request Business Support</a>
+            <a class="btn primary" href="#services" data-i18n="hero.cta1">Explore services</a>
+            <a class="btn" href="/pages/company.html" data-i18n="hero.cta2">Company profile</a>
           </div>
-          <div class="trust-row">
-            <div class="trust-card"><strong>Registered Business</strong><span>BunnyEra LLC, Wyoming, United States</span></div>
-            <div class="trust-card"><strong>Service Focus</strong><span>Ecommerce, content, websites, workflow consulting</span></div>
-            <div class="trust-card"><strong>Delivery Model</strong><span>Digital services delivered online</span></div>
+          <div class="facts">
+            <div class="fact"><b data-i18n="fact1.t">Registered entity</b><span data-i18n="fact1.d">BunnyEra LLC, Wyoming, USA</span></div>
+            <div class="fact"><b data-i18n="fact2.t">Delivery model</b><span data-i18n="fact2.d">Remote, digital deliverables</span></div>
+            <div class="fact"><b data-i18n="fact3.t">Response time</b><span data-i18n="fact3.d">Within 1 business day</span></div>
           </div>
         </div>
-        <div class="hero-panel" aria-label="BunnyEra service workflow overview">
-          <div class="panel-top"><b>Operations Workflow</b><span class="status">ACTIVE</span></div>
-          <div class="workflow">
-            <div class="step"><div><b>01 · Product & Market Research</b><span>Category, competitor, pricing, and opportunity review.</span></div><span>Research</span></div>
-            <div class="step"><div><b>02 · Listing & Content Creation</b><span>Product titles, descriptions, campaign copy, and social content.</span></div><span>Content</span></div>
-            <div class="step"><div><b>03 · Storefront Support</b><span>Website pages, landing pages, FAQ, policies, and support copy.</span></div><span>Website</span></div>
-            <div class="step"><div><b>04 · Workflow Automation</b><span>Repeatable AI-assisted processes for daily ecommerce operations.</span></div><span>Automation</span></div>
+
+        <div class="panel">
+          <div class="panel-top"><b data-i18n="panel.title">Typical engagement</b><span class="status" data-i18n="panel.status">ONLINE</span></div>
+          <div class="steps">
+            <div class="step">
+              <div><b data-i18n="step1.t">01 Scope &amp; brief</b><span data-i18n="step1.d">Objectives, channels, platforms and timeline</span></div>
+              <span class="tag" data-i18n="step1.tag">Brief</span>
+            </div>
+            <div class="step">
+              <div><b data-i18n="step2.t">02 Production</b><span data-i18n="step2.d">Research, copy, page content and templates</span></div>
+              <span class="tag" data-i18n="step2.tag">Build</span>
+            </div>
+            <div class="step">
+              <div><b data-i18n="step3.t">03 Review</b><span data-i18n="step3.d">Structured revisions within the agreed scope</span></div>
+              <span class="tag" data-i18n="step3.tag">Revise</span>
+            </div>
+            <div class="step">
+              <div><b data-i18n="step4.t">04 Handover</b><span data-i18n="step4.d">Final files and implementation notes</span></div>
+              <span class="tag" data-i18n="step4.tag">Deliver</span>
+            </div>
           </div>
         </div>
       </div>
@@ -134,34 +84,40 @@
     <section id="services">
       <div class="wrap">
         <div class="section-head">
-          <h2>Services</h2>
-          <p>Clear, practical digital business services for sellers, online brands, and small teams that need operational support without building a large internal department.</p>
+          <h2 data-i18n="svc.h2">Services</h2>
+          <p data-i18n="svc.p">Service lines for online sellers, small brands and ecommerce teams. Each project is scoped in writing before work starts.</p>
         </div>
         <div class="grid-3">
-          <div class="service"><div class="icon">🛒</div><h3>Ecommerce Operations Support</h3><p>Product upload support, listing structure, category organization, title optimization, and store content improvement.</p></div>
-          <div class="service"><div class="icon">🔎</div><h3>Product Research & Market Analysis</h3><p>Competitor review, pricing checks, product positioning, niche research, and opportunity summaries for ecommerce decision-making.</p></div>
-          <div class="service"><div class="icon">✍️</div><h3>AI Content & Marketing Workflow</h3><p>Advertising copy, social media captions, short video scripts, campaign ideas, email copy, and content workflow templates.</p></div>
-          <div class="service"><div class="icon">🌐</div><h3>Website & Storefront Support</h3><p>Business website copy, landing pages, product pages, FAQ pages, contact pages, and policy page preparation.</p></div>
-          <div class="service"><div class="icon">💬</div><h3>Customer Support Templates</h3><p>Customer service replies, return and refund response templates, shipping communication, and after-sales support scripts.</p></div>
-          <div class="service"><div class="icon">⚙️</div><h3>Automation & Workflow Consulting</h3><p>AI tool setup, process documentation, operational checklists, and repeatable workflows for ecommerce teams.</p></div>
-        </div>
-      </div>
-    </section>
-
-    <section id="about">
-      <div class="wrap grid-2">
-        <div class="section-head">
-          <h2>About BunnyEra</h2>
-          <p>BunnyEra LLC is a United States registered company focused on AI-assisted ecommerce operations and digital business services.</p>
-        </div>
-        <div class="card">
-          <h3>What we do</h3>
-          <p>We support cross-border sellers and online brands with research, content, website operations, and workflow automation. Our work is service-based and delivered digitally through online collaboration.</p>
-          <ul>
-            <li>We do not provide banking, money transmission, crypto exchange, or payment processing services.</li>
-            <li>We do not sell restricted financial products or regulated investment products.</li>
-            <li>We focus on legitimate ecommerce operations, digital content, and business workflow support.</li>
-          </ul>
+          <div class="card">
+            <div class="icon">01</div>
+            <h3 data-i18n="svc1.t">Ecommerce operations support</h3>
+            <p data-i18n="svc1.d">Product data preparation, listing structure, category organisation, title and attribute clean-up, and store content maintenance.</p>
+          </div>
+          <div class="card">
+            <div class="icon">02</div>
+            <h3 data-i18n="svc2.t">Product research &amp; market analysis</h3>
+            <p data-i18n="svc2.d">Competitor and pricing checks, category shortlists, keyword and demand notes, and written opportunity summaries.</p>
+          </div>
+          <div class="card">
+            <div class="icon">03</div>
+            <h3 data-i18n="svc3.t">Listing &amp; marketing content</h3>
+            <p data-i18n="svc3.d">Product descriptions, ad copy, email copy, social captions, short-video scripts and campaign briefs.</p>
+          </div>
+          <div class="card">
+            <div class="icon">04</div>
+            <h3 data-i18n="svc4.t">Website &amp; storefront support</h3>
+            <p data-i18n="svc4.d">Business website copy, landing and product pages, FAQ, contact and policy page drafting, plus basic page fixes.</p>
+          </div>
+          <div class="card">
+            <div class="icon">05</div>
+            <h3 data-i18n="svc5.t">Customer support templates</h3>
+            <p data-i18n="svc5.d">Reply templates for pre-sales questions, shipping updates, returns and after-sales follow-up.</p>
+          </div>
+          <div class="card">
+            <div class="icon">06</div>
+            <h3 data-i18n="svc6.t">Workflow documentation &amp; automation</h3>
+            <p data-i18n="svc6.d">Process mapping, checklists, SOP documents and AI-assisted workflow configuration for repeatable tasks.</p>
+          </div>
         </div>
       </div>
     </section>
@@ -169,50 +125,107 @@
     <section id="process">
       <div class="wrap">
         <div class="section-head">
-          <h2>How projects work</h2>
-          <p>Each project starts with a clear business requirement and ends with usable digital deliverables.</p>
+          <h2 data-i18n="proc.h2">How a project runs</h2>
+          <p data-i18n="proc.p">Three stages, confirmed in writing so both sides know what is delivered and when.</p>
         </div>
         <div class="grid-3">
-          <div class="policy-card"><h3>1. Requirement Review</h3><p>We review the business objective, product category, target customers, platform requirements, and delivery timeline.</p></div>
-          <div class="policy-card"><h3>2. Digital Service Delivery</h3><p>We prepare written materials, website content, product research, operational templates, or workflow documentation.</p></div>
-          <div class="policy-card"><h3>3. Revision & Support</h3><p>We provide reasonable revisions based on the agreed service scope and help the client apply the materials to their business.</p></div>
+          <div class="card">
+            <h3 data-i18n="proc1.t">1 · Scope and quote</h3>
+            <p data-i18n="proc1.d">We review your objective, channels and timeline, then confirm deliverables, price and delivery date in writing.</p>
+          </div>
+          <div class="card">
+            <h3 data-i18n="proc2.t">2 · Production</h3>
+            <p data-i18n="proc2.d">We prepare the agreed materials and share drafts for your review inside the agreed timeframe.</p>
+          </div>
+          <div class="card">
+            <h3 data-i18n="proc3.t">3 · Revisions and handover</h3>
+            <p data-i18n="proc3.d">Included revisions are applied, final files are handed over, and short implementation guidance is provided.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="callout">
+          <h3 data-i18n="comp.h2">What we do and do not do</h3>
+          <p data-i18n="comp.p" style="color:var(--muted);margin-top:8px;">To keep engagements clear, this is the scope of our business.</p>
+          <ul>
+            <li data-i18n="comp.i1">We provide business and digital services only, invoiced as service fees.</li>
+            <li data-i18n="comp.i2">We do not offer banking, money transmission, currency exchange, remittance, investment or payment processing services.</li>
+            <li data-i18n="comp.i3">We do not sell regulated financial products, and we do not hold client funds.</li>
+            <li data-i18n="comp.i4">Client data is used only to deliver the agreed work.</li>
+          </ul>
         </div>
       </div>
     </section>
 
     <section id="company">
-      <div class="wrap company-box">
-        <div class="section-head">
-          <h2>Company information</h2>
-          <p>Business details for customers, partners, and verification teams.</p>
+      <div class="wrap grid-2">
+        <div>
+          <div class="section-head">
+            <h2 data-i18n="det.h2">Company details</h2>
+            <p data-i18n="det.p">Business information for customers, partners and verification teams.</p>
+          </div>
+          <a class="btn" href="/pages/company.html" data-i18n="det.more">View the full company profile →</a>
         </div>
-        <div class="info-list">
-          <div class="info-row"><span>Legal name</span><b>BunnyEra LLC</b></div>
-          <div class="info-row"><span>Entity type</span><b>Limited Liability Company (LLC)</b></div>
-          <div class="info-row"><span>Registered location</span><b>Wyoming, United States</b></div>
-          <div class="info-row"><span>Business address</span><b>5830 E 2ND ST, STE 7000 #28099, Casper, WY 82609, United States</b></div>
-          <div class="info-row"><span>Business category</span><b>Ecommerce operations, digital services, content creation, and workflow consulting</b></div>
-          <div class="info-row"><span>Website</span><b>https://bunnyera.com</b></div>
-          <div class="info-row"><span>Email</span><b><a href="mailto:support@bunnyerapro.com">support@bunnyerapro.com</a></b></div>
+        <div class="card">
+          <table class="info">
+            <tr><th data-i18n="det.legal">Legal name</th><td>BunnyEra LLC</td></tr>
+            <tr><th data-i18n="det.entity">Entity type</th><td>Limited Liability Company (Wyoming, USA)</td></tr>
+            <tr><th data-i18n="det.addr">Registered address</th><td>5830 E 2ND ST, STE 7000 #28099, Casper, WY 82609, United States</td></tr>
+            <tr><th data-i18n="det.cat">Business category</th><td>Ecommerce operations support and digital business services</td></tr>
+            <tr><th data-i18n="det.site">Website</th><td><a href="https://bunnyera.com">bunnyera.com</a></td></tr>
+            <tr><th data-i18n="det.email">Email</th><td><a class="mailto" data-mail-user="support" data-mail-domain="bunnyerapro.com" href="#contact">support [at] bunnyerapro.com</a></td></tr>
+          </table>
         </div>
       </div>
     </section>
 
-    <section id="contact">
-      <div class="wrap contact-card">
+    <section id="faq" class="faq">
+      <div class="wrap">
         <div class="section-head">
-          <h2>Contact</h2>
-          <p>For business inquiries, service requests, partnership discussions, or account verification questions, contact BunnyEra LLC by email.</p>
-          <div class="actions"><a class="btn primary" href="mailto:support@bunnyerapro.com">Email BunnyEra</a></div>
+          <h2 data-i18n="faq.h2">Common questions</h2>
+          <p data-i18n="faq.p">The questions we receive most often from clients and verification teams.</p>
+        </div>
+        <details open>
+          <summary data-i18n="faq.q1">What do you deliver?</summary>
+          <p data-i18n="faq.a1">Written, digital deliverables: research documents, product and marketing copy, website page content, support templates and process documents.</p>
+        </details>
+        <details>
+          <summary data-i18n="faq.q2">How is pricing set?</summary>
+          <p data-i18n="faq.a2">Each project is quoted individually based on scope, volume and turnaround. The quote is confirmed in writing before work begins.</p>
+        </details>
+        <details>
+          <summary data-i18n="faq.q3">How do I start?</summary>
+          <p data-i18n="faq.a3">Email us with your company, website, the service you need and your timeline. We reply within one business day.</p>
+        </details>
+        <details>
+          <summary data-i18n="faq.q4">Do you handle payments or funds?</summary>
+          <p data-i18n="faq.a4">No. We issue service invoices only and never hold or transfer client funds.</p>
+        </details>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="wrap contact-grid">
+        <div>
+          <div class="section-head">
+            <h2 data-i18n="ct.h2">Contact</h2>
+            <p data-i18n="ct.p">For service inquiries, quotations or verification requests, email us and we will reply within one business day.</p>
+          </div>
+          <div class="actions">
+            <a class="btn primary mailto" data-mail-user="support" data-mail-domain="bunnyerapro.com" data-mail-static="1" href="#">support@bunnyerapro.com</a>
+          </div>
         </div>
         <div class="card">
-          <h3>Service inquiries</h3>
-          <p>Please include your company name, website, requested service, target market, and expected timeline. We review each request before confirming the service scope.</p>
+          <h3 data-i18n="ct.cardT">What to include</h3>
+          <p data-i18n="ct.cardP">A short note with the details below helps us quote accurately.</p>
           <ul>
-            <li>Product research and ecommerce operations</li>
-            <li>Website and storefront support</li>
-            <li>Marketing content and social media workflow</li>
-            <li>AI-assisted business process setup</li>
+            <li data-i18n="ct.i1">Company name and website</li>
+            <li data-i18n="ct.i2">Service you need</li>
+            <li data-i18n="ct.i3">Target market or sales channels</li>
+            <li data-i18n="ct.i4">Expected timeline</li>
           </ul>
         </div>
       </div>
@@ -221,17 +234,21 @@
 
   <footer>
     <div class="wrap footer-grid">
-      <div>
-        <b>BunnyEra LLC</b><br />AI-assisted ecommerce operations and digital business services.
+      <div class="footer-brand">
+        <b>BunnyEra LLC</b><br />
+        <span data-i18n="ft.tag">Ecommerce operations support and digital business services.</span>
       </div>
       <div class="legal-links">
+        <a href="/pages/company.html" data-i18n="nav.company">Company</a>
         <a href="/privacy.html">Privacy Policy</a>
         <a href="/terms.html">Terms of Service</a>
         <a href="/refund.html">Refund Policy</a>
         <a href="/delivery.html">Delivery Policy</a>
       </div>
-      <div>© 2026 BunnyEra LLC. All rights reserved.</div>
+      <div data-i18n="ft.rights">© 2026 BunnyEra LLC. All rights reserved.</div>
     </div>
   </footer>
+
+  <script src="/assets/i18n.js"></script>
 </body>
 </html>
