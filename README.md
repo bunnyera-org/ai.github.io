@@ -1,63 +1,34 @@
-# ai.github.io
+# bunnyera.com
 
-BunnyEra Official Website (V1).
+Static company website for **BunnyEra LLC** (Wyoming, United States) — ecommerce operations support and digital business services.
 
-This repository hosts the public-facing BunnyEra website for the `bunnyera.com` domain.
+Served with GitHub Pages from the `main` branch root, custom domain `bunnyera.com` (see `CNAME`).
 
-## Tech Form
+## Structure
 
-- Pure static HTML/CSS
-- No React / Next.js / Vite
-- No package.json
-- Pages must be viewable by directly opening `index.html`
-
-## Local View
-
-- Open [index.html](file:///d:/GitHub/BunnyEraRepos/ai.github.io/index.html) in a browser
-- No build steps, no dev server required
-
-## Domain
-
-- Custom domain is configured via [CNAME](file:///d:/GitHub/BunnyEraRepos/ai.github.io/CNAME)
-- Do not delete `CNAME` unless domain configuration changes
-
-## Repository Rules (Public-Safe)
-
-Do not store or publish:
-
-- API keys, tokens, `.env`
-- Payment information
-- Customer private data
-- Internal credentials / private business documents
-- Any restricted BunnyEra/Momo/IP character image assets
-
-Public brand assets should live in `bunnyera-resources`. Official documentation should live in `bunnyera-docs`.
-
-## Project Structure
-
-```txt
-ai.github.io/
-├─ index.html
-├─ style.css
-├─ 404.html
-├─ robots.txt
-├─ sitemap.xml
-├─ assets/
-│  ├─ icons/
-│  └─ images/
-├─ docs/
-├─ models/
-├─ CNAME
-├─ LICENSE
-└─ README.md
+```
+index.html              Home (English source text + language switcher)
+pages/company.html      Company profile / business details
+privacy.html            Privacy Policy
+terms.html              Terms of Service
+refund.html             Refund Policy
+delivery.html           Delivery Policy
+404.html                Not found page
+assets/site.css         Shared styles
+assets/i18n.js          Language switcher (en, zh-CN, zh-TW, ja, es, de)
+assets/favicon.png      Site icon
+assets/logo-header.png  Header logo
+sitemap.xml, robots.txt
 ```
 
-## Related Repositories
+## Notes
 
-- bunnyera-console
-- bunnyera-ai
-- bunnyera-claw
-- bunnyera-docs
-- bunnyera-resources
-- bunnyera-community
+- English is the source language. Translations are stored in `assets/i18n.js`; missing keys fall back to the English markup.
+- The selected language is stored in `localStorage` and can be forced with `?lang=zh-CN` (also `en`, `zh-TW`, `ja`, `es`, `de`).
+- Contact email is written as `support [at] bunnyerapro.com` in the markup and assembled by script, so email obfuscation does not affect display.
 
+## Maintenance
+
+Edit the HTML files directly, commit to `main`, and GitHub Pages rebuilds automatically.
+
+© 2026 BunnyEra LLC. All rights reserved.
