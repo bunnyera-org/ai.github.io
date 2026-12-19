@@ -1,34 +1,52 @@
 # bunnyera.com
 
-Static company website for **BunnyEra LLC** (Wyoming, United States) — ecommerce operations support and digital business services.
+Static product website for **BunnyEra LLC** (Wyoming, United States). The company sells
+downloadable digital products: n8n workflow templates (JSON) and PDF setup guides.
 
-Served with GitHub Pages from the `main` branch root, custom domain `bunnyera.com` (see `CNAME`).
+Served by GitHub Pages from the `main` branch root, on the custom domain `bunnyera.com`
+(see `CNAME`). There is no build step and no framework — every page is hand-maintained HTML.
 
-## Structure
+## Pages
+
+| File | Purpose |
+|---|---|
+| `index.html` | Home — what we sell, how buying works, company details, FAQ, contact |
+| `products.html` | Product page — n8n Workflow Pack, contents, requirements, price, delivery |
+| `pages/company.html` | Company profile / business scope for customers and verification teams |
+| `privacy.html` | Privacy Policy |
+| `terms.html` | Terms of Service (licence, payment, delivery, refunds) |
+| `refund.html` | Refund Policy |
+| `delivery.html` | Delivery Policy — email delivery only, no physical shipping |
+| `404.html` | Not found page (`noindex`) |
+
+## Assets and support files
 
 ```
-index.html              Home (English source text + language switcher)
-pages/company.html      Company profile / business details
-privacy.html            Privacy Policy
-terms.html              Terms of Service
-refund.html             Refund Policy
-delivery.html           Delivery Policy
-404.html                Not found page
-assets/site.css         Shared styles
-assets/i18n.js          Language switcher (en, zh-CN, zh-TW, ja, es, de)
+assets/site.css         Shared stylesheet (all pages)
 assets/favicon.png      Site icon
 assets/logo-header.png  Header logo
-sitemap.xml, robots.txt
+sitemap.xml             All indexable pages, listed for search engines
+robots.txt              Allows all crawlers, declares the sitemap
+CNAME                   bunnyera.com
+LICENSE                 BunnyEra Proprietary License (all rights reserved)
 ```
 
-## Notes
+## Conventions
 
-- English is the source language. Translations are stored in `assets/i18n.js`; missing keys fall back to the English markup.
-- The selected language is stored in `localStorage` and can be forced with `?lang=zh-CN` (also `en`, `zh-TW`, `ja`, `es`, `de`).
-- Contact email is written as `support [at] bunnyerapro.com` in the markup and assembled by script, so email obfuscation does not affect display.
+- The site is English-only. There is no language switcher; do not reintroduce a translation layer without a full review, because translated copy must stay aligned with the current product scope.
+- Every page carries `<title>`, `meta description`, `canonical`, Open Graph and Twitter Card tags. Keep them in sync when a page is renamed.
+- The site states the business scope explicitly: digital products only, no consulting or client work, no banking or payment processing, Paddle acts as merchant of record.
+- Prices are shown in USD before payment; delivery is by email download link within 24 hours.
 
 ## Maintenance
 
-Edit the HTML files directly, commit to `main`, and GitHub Pages rebuilds automatically.
+1. Edit the HTML files directly.
+2. Update `sitemap.xml` `lastmod` for any page whose content changed.
+3. Commit to `main`; GitHub Pages rebuilds automatically (legacy build, root of `main`).
+4. Verify the deployed result at https://bunnyera.com after the build completes.
+
+## Contact
+
+support@bunnyerapro.com
 
 © 2026 BunnyEra LLC. All rights reserved.
