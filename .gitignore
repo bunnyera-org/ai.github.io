@@ -1,0 +1,29 @@
+# 依赖与构建产物
+node_modules/
+dist/
+build/
+out/
+target/
+.next/
+.nuxt/
+coverage/
+
+# 环境变量与密钥
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+secrets/
+credentials.json
+
+# 编辑器与系统文件
+.vscode/
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+
+# 日志
+logs/
+*.log
